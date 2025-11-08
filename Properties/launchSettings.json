@@ -1,6 +1,5 @@
 {
   "$schema": "http://json.schemastore.org/launchsettings.json",
-  "_comment": "This file is for LOCAL DEVELOPMENT ONLY. Production uses environment variables from the hosting platform.",
   "profiles": {
     "http": {
       "commandName": "Project",
