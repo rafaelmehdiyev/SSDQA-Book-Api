@@ -1,3 +1,5 @@
+using ValidationException = BookApi.Exceptions.ValidationException;
+
 namespace BookApi.Middleware;
 
 public class GlobalExceptionMiddleware

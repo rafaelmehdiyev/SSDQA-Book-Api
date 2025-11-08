@@ -1,5 +1,6 @@
 {
   "$schema": "http://json.schemastore.org/launchsettings.json",
+  "_comment": "This file is for LOCAL DEVELOPMENT ONLY. Production uses environment variables from the hosting platform.",
   "profiles": {
     "http": {
       "commandName": "Project",
@@ -8,7 +9,10 @@
       "launchUrl": "swagger",
       "applicationUrl": "http://localhost:5000",
       "environmentVariables": {
-        "ASPNETCORE_ENVIRONMENT": "Development"
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "JWT_KEY": "X8fT3nqZpQ9w2Lr7sV1yGmE6bH4cUjK0aN9tWzY5dR8oPqS3vC2xF7lJ1iM0eB6h",
+        "JWT_ISSUER": "BookApi",
+        "JWT_AUDIENCE": "BookApiUsers"
       }
     },
     "https": {
@@ -18,7 +22,10 @@
       "launchUrl": "swagger",
       "applicationUrl": "https://localhost:5001;http://localhost:5000",
       "environmentVariables": {
-        "ASPNETCORE_ENVIRONMENT": "Development"
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "JWT_KEY": "X8fT3nqZpQ9w2Lr7sV1yGmE6bH4cUjK0aN9tWzY5dR8oPqS3vC2xF7lJ1iM0eB6h",
+        "JWT_ISSUER": "BookApi",
+        "JWT_AUDIENCE": "BookApiUsers"
       }
     }
   }

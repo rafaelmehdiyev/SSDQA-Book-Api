@@ -20,3 +20,4 @@ global using FluentValidation;
 global using System.Text.RegularExpressions;
 global using System.IdentityModel.Tokens.Jwt;
 global using System.Security.Claims;
+global using BookApi.DTOs;

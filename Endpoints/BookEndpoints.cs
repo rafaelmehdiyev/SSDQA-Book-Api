@@ -1,4 +1,4 @@
-
+using ValidationException = BookApi.Exceptions.ValidationException;
 
 namespace BookApi.Endpoints;
 
